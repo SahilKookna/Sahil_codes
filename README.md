@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/SahilKookna/Sahil_codes/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/SahilKookna/Sahil_codes/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/SahilKookna/Sahil_codes/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/SahilKookna/Sahil_codes/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/SahilKookna/Sahil_codes/tree/master/0342-power-of-four) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SahilKookna/Sahil_codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SahilKookna/Sahil_codes/tree/master/1248-count-number-of-nice-subarrays) |
@@ -447,4 +448,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/SahilKookna/Sahil_codes/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SahilKookna/Sahil_codes/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
