@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/SahilKookna/Sahil_codes/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/SahilKookna/Sahil_codes/tree/master/0410-split-array-largest-sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SahilKookna/Sahil_codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0485-max-consecutive-ones](https://github.com/SahilKookna/Sahil_codes/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/SahilKookna/Sahil_codes/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/SahilKookna/Sahil_codes/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/SahilKookna/Sahil_codes/tree/master/0904-fruit-into-baskets) |
